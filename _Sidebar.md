@@ -1,13 +1,13 @@
-**[Home](https://github.com/KissUltra/firmware/wiki)** <br />
-**[Getting Started](https://github.com/KissUltra/firmware/wiki/Getting-Started)** <br />
+**[Home](https://github.com/krknopp/kiss-ultra-wiki/wiki)** <br />
+**[Getting Started](https://github.com/krknopp/kiss-ultra-wiki/wiki/Getting-Started)** <br />
 
 Hardware <br />
 
-**[FCFC Ultra](https://github.com/KissUltra/firmware/wiki/Hardware:-FCFC-Ultra)** <br />
-**[FCFC Ultra Mini](https://github.com/KissUltra/firmware/wiki/Hardware:-FCFC-Ultra-Mini)** <br />
-**[Ultra PDB](https://github.com/KissUltra/firmware/wiki/Hardware:-Ultra-PDB)** <br />
+**[FCFC Ultra](https://github.com/krknopp/kiss-ultra-wiki/wiki/Hardware:-FCFC-Ultra)** <br />
+**[FCFC Ultra Mini](https://github.com/krknopp/kiss-ultra-wiki/wiki/Hardware:-FCFC-Ultra-Mini)** <br />
+**[Ultra PDB](https://github.com/krknopp/kiss-ultra-wiki/wiki/Hardware:-Ultra-PDB)** <br />
 
 ULTRA OSD <br />
 
-**[General Navigation](https://github.com/KissUltra/firmware/wiki/OSD:-General-Navigation)** <br />
-**[DJI Configuration](https://github.com/KissUltra/firmware/wiki/OSD:-DJI-Configuration)** <br />
+**[General Navigation](https://github.com/krknopp/kiss-ultra-wiki/wiki/OSD:-General-Navigation)** <br />
+**[DJI Configuration](https://github.com/krknopp/kiss-ultra-wiki/wiki/OSD:-DJI-Configuration)** <br />
