@@ -1,4 +1,4 @@
-# Welcome to Kiss ULTRA WIKI!
+# The Kiss Ultra!
 ![Kiss Ultra](https://raw.githubusercontent.com/wiki/krknopp/kiss-ultra-wiki/images/kiss-ultra.png)
 ## Hardware:
 - Iconic KISS “H” form factor 30.5x30.5mm mounting (With permission of Flyduino)
