@@ -1,1 +1,1 @@
-Welcome to the kiss-ultra-wiki wiki!
+Welcome to Kiss ULTRA WIKI!
