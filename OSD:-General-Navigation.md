@@ -1,4 +1,4 @@
-To enter OSD, hold YAW left for 3 seconds.
+To enter OSD, hold YAW left for 3 seconds.<br>
 <img src="https://raw.githubusercontent.com/wiki/krknopp/kiss-ultra-wiki/images/menu-enter-osd.png" alt="DJI OSD All" width="400">
 
 All navigation in the Ultra OSD is done with the right stick. Usual movements are UP, DOWN, LEFT, RIGHT.
