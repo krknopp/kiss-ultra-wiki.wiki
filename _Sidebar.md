@@ -15,3 +15,4 @@ ULTRA OSD <br />
 Tuning and References<br />
 **[Default Tune](https://github.com/krknopp/kiss-ultra-wiki/wiki/Tuning:-Default-Tune)** <br />
 **[BLHeli32 Dividers](https://github.com/krknopp/kiss-ultra-wiki/wiki/Tuning:-BLHeli32-Dividers)** <br />
+**[Ultra PDB Wiring](https://github.com/krknopp/kiss-ultra-wiki/wiki/Tuning:-Ultra-PDB)** <br />
