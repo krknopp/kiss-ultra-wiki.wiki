@@ -11,3 +11,7 @@ ULTRA OSD <br />
 
 **[General Navigation](https://github.com/krknopp/kiss-ultra-wiki/wiki/OSD:-General-Navigation)** <br />
 **[DJI Configuration](https://github.com/krknopp/kiss-ultra-wiki/wiki/OSD:-DJI-Configuration)** <br />
+
+Tuning and References
+**[General Navigation](https://github.com/krknopp/kiss-ultra-wiki/wiki/Tuning:-Default-Tune)** <br />
+**[General Navigation](https://github.com/krknopp/kiss-ultra-wiki/wiki/Tuning:-BLHeli32-Dividers)** <br />
