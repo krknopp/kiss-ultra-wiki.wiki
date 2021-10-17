@@ -10,5 +10,5 @@ The commands can be short and long. That makes it possible to have 10 different 
 Hold the right stick to the left to exit any menu.
 
 Use a diagonal to save or cancel any changes that were made.<br>
-<img src="https://raw.githubusercontent.com/wiki/krknopp/kiss-ultra-wiki/images/menu-enter-osd.png" alt="Menu Save" width="400">
+<img src="https://raw.githubusercontent.com/wiki/krknopp/kiss-ultra-wiki/images/menu-save.png" alt="Menu Save" width="400">
 
