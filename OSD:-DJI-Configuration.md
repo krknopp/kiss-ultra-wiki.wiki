@@ -7,4 +7,4 @@ The Ultra OSD on DJI FPV can be configured in a few ways.  In the GUI, select ei
 
 ## GUI Configuration
 Ensure Custom is set in the GUI drop down menu.<br>
-![DJI OSD Custom](https://raw.githubusercontent.com/wiki/krknopp/kiss-ultra-wiki/images/dji-osd-layout.png = 200x200)
+<img src="https://raw.githubusercontent.com/wiki/krknopp/kiss-ultra-wiki/images/dji-osd-layout.png" width="400">
