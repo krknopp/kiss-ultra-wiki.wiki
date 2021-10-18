@@ -1,6 +1,6 @@
 # BLHeli32 Current Sensor Dividers
 
-KISS Ultra flight controllers from BLHeli32 ESCs, but the data returned from each ESC is enough different from others, that a divider is needed.  Below are several that we've gathered.
+KISS Ultra flight controllers from BLHeli32 ESCs, but the data returned from each brand of ESC is enough different from other brands, that a divider is needed.  Below are several that we've gathered.
 
 | ESC Brand | ESC Model | Divider |
 | --------- | --------- | ------- |
